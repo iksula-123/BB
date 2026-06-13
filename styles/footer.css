@@ -1,0 +1,74 @@
+.bb_footer {
+  background: #020d23;
+  padding: 60px 0 30px;
+}
+
+.bb_footer_heading {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.bb_footer_link {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 400;
+  transition: all 0.3s ease;
+}
+
+.bb_footer_link:hover {
+  opacity: 0.8;
+}
+
+.bb_footer_address {
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 420px;
+}
+
+.bb_footer_divider {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.12);
+  margin-top: 70px;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+  .bb_footer {
+    padding: 50px 0 25px;
+  }
+
+  .bb_footer_heading {
+    font-size: 18px;
+  }
+
+  .bb_footer_link,
+  .bb_footer_address {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .bb_footer {
+    padding: 40px 0 20px;
+  }
+
+  .bb_footer_heading {
+    font-size: 18px;
+  }
+
+  .bb_footer_link,
+  .bb_footer_address {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .bb_footer_divider {
+    margin-top: 40px;
+  }
+}

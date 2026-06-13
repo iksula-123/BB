@@ -1,0 +1,83 @@
+/* ==========================
+   HEADER
+========================== */
+
+.bb_header {
+  background: #ffffff;
+  border-bottom: 1px solid #E8EDF5;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.bb_nav_link {
+  color: #1F1F1F;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.bb_nav_link:hover {
+  color: #033887;
+}
+
+/* Login Button */
+
+.bb_login_btn {
+  min-width: 82px;
+  height: 42px;
+  padding: 0 20px;
+  border-radius: 999px;
+  border: 1px solid #033887;
+  background: #EAF1FF;
+  color: #033887;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.bb_login_btn:hover {
+  background: #DCE8FF;
+}
+
+/* Apply Button */
+
+.bb_apply_btn {
+  min-width: 124px;
+  height: 42px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: #033887;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.bb_apply_btn:hover {
+  background: #022d70;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+  .bb_nav_link {
+    font-size: 15px;
+  }
+
+  .bb_login_btn,
+  .bb_apply_btn {
+    height: 40px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 991px) {
+
+  .bb_header {
+    padding: 0;
+  }
+}

@@ -1,0 +1,1703 @@
+.hire_hero_section {
+  background: #001e54;
+}
+
+.hire_hero_label {
+  color: #D4AF37;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.hire_hero_title {
+  color: #ffffff;
+  font-size:48px;
+  font-weight: 700;
+  line-height: 1.12;
+  margin-bottom: 30px;
+}
+
+.hire_hero_title span {
+  color: #D4AF37;
+}
+
+.hire_hero_desc {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 20px;
+  line-height: 1.7;
+  max-width: 620px;
+  margin-bottom: 35px;
+}
+
+.hire_hero_btn {
+  background: #D4AF37;
+  color: #001e54;
+  border: none;
+  border-radius: 999px;
+  padding: 18px 34px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hire_hero_btn:hover {
+  transform: translateY(-3px);
+}
+
+.hire_hero_note {
+  margin-top: 25px;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.hire_hero_image_wrapper {
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.hire_hero_image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+
+  .hire_hero_title {
+    font-size: 54px;
+  }
+
+  .hire_hero_desc {
+    font-size: 18px;
+  }
+
+  .hire_hero_image_wrapper {
+    margin-top: 20px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .hire_hero_section {
+    padding: 60px 0;
+  }
+
+  .hire_hero_title {
+    font-size: 38px;
+  }
+
+  .hire_hero_desc {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .hire_hero_btn {
+    width: 100%;
+    font-size: 16px;
+    padding: 16px 24px;
+  }
+
+  .hire_hero_note {
+    font-size: 13px;
+  }
+}
+/* =====================================
+   HIRE STATS
+===================================== */
+
+.hire_stats_section {
+  background: #fff;
+}
+
+.hire_stats_card {
+  background: #102a5c;
+  border-radius: 8px;
+  padding: 24px 20px;
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.hire_stats_card:hover {
+  transform: translateY(-4px);
+}
+
+.hire_stats_card h3 {
+  color: #D4AF37;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.hire_stats_card p {
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.5;
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+  .hire_stats_card h3 {
+    font-size: 28px;
+  }
+
+  .hire_stats_card {
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .hire_stats_section {
+    padding: 40px 0;
+  }
+
+  .hire_stats_card {
+    min-height: auto;
+    padding: 18px;
+  }
+
+  .hire_stats_card h3 {
+    font-size: 22px;
+  }
+
+  .hire_stats_card p {
+    font-size: 12px;
+  }
+}
+
+/* ==========================================
+   HIRE CHALLENGE SECTION
+========================================== */
+
+.hire_challenge_section {
+  background: #f8f9fc;
+}
+
+.hire_challenge_label {
+  color: #D4AF37;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hire_challenge_title {
+  max-width: 1200px;
+  margin: 20px auto 0;
+  color: #033887;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hire_challenge_content p {
+  color: rgba(30, 30, 30, 0.75);
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.hire_challenge_card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 32px;
+  transition: all 0.3s ease;
+}
+
+.hire_challenge_card:hover {
+  transform: translateY(-4px);
+}
+
+.hire_challenge_card h3 {
+  color: #033887;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.hire_challenge_card p {
+  color: rgba(30, 30, 30, 0.8);
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.hire_challenge_card span {
+  color: rgba(30, 30, 30, 0.45);
+  font-size: 13px;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 991px) {
+
+  .hire_challenge_section {
+    padding: 80px 0;
+  }
+
+  .hire_challenge_title {
+    font-size: 42px;
+  }
+
+  .hire_challenge_content p {
+    font-size: 16px;
+  }
+
+  .hire_challenge_card h3 {
+    font-size: 34px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .hire_challenge_section {
+    padding: 60px 0;
+  }
+
+  .hire_challenge_title {
+    font-size: 32px;
+    line-height: 1.3;
+  }
+
+  .hire_challenge_content p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .hire_challenge_card {
+    padding: 24px;
+  }
+
+  .hire_challenge_card h3 {
+    font-size: 28px;
+  }
+
+  .hire_challenge_card p {
+    font-size: 14px;
+  }
+
+  .hire_challenge_card span {
+    font-size: 12px;
+  }
+}
+/* ==========================================
+   WHY INDIA SECTION
+========================================== */
+
+.hire_why_india_section {
+  background: #fff;
+}
+
+.hire_why_india_label {
+  color: #D4AF37;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hire_why_india_title {
+  max-width: 900px;
+  margin: 20px auto 0;
+  color: #033887;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hire_why_india_desc {
+  max-width: 760px;
+  margin: 40px auto 0;
+  color: rgba(30, 30, 30, 0.7);
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+.hire_why_india_card {
+  
+  border-radius: 18px;
+  padding: 36px 24px;
+  text-align: center;
+  transition: all 0.3s ease;
+  background: #F8F9FC;
+  border-radius: 14px;
+}
+
+.hire_why_india_card:hover {
+  transform: translateY(-5px);
+}
+
+.hire_why_india_card h3 {
+  color: #033887;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 14px;  
+}
+
+.hire_why_india_card p {
+  color: rgba(30, 30, 30, 0.65);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+
+  .hire_why_india_title {
+    font-size: 42px;
+  }
+
+  .hire_why_india_desc {
+    font-size: 17px;
+  }
+
+  .hire_why_india_card h3 {
+    font-size: 32px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .hire_why_india_section {
+    padding: 60px 0;
+  }
+
+  .hire_why_india_title {
+    font-size: 32px;
+    line-height: 1.3;
+  }
+
+  .hire_why_india_desc {
+    font-size: 15px;
+    margin-top: 25px;
+  }
+
+  .hire_why_india_card {
+    padding: 24px 16px;
+  }
+
+  .hire_why_india_card h3 {
+    font-size: 24px;
+  }
+
+  .hire_why_india_card p {
+    font-size: 13px;
+  }
+}
+/* ===================================
+   REACH SECTION
+=================================== */
+
+.hire_reach_section{
+  background:#001E54;
+}
+
+.hire_reach_label{
+  color:#D4AF37;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.hire_reach_title{
+  color:#fff;
+  font-size:48px;
+  font-weight:700;
+  margin-top:18px;
+}
+
+.hire_reach_desc{
+  max-width:700px;
+  margin:25px auto 0;
+  color:rgba(255,255,255,.75);
+  font-size:20px;
+  line-height:1.7;
+}
+
+/* Cards */
+
+.hire_reach_cards{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:20px;
+  margin-top:60px;
+}
+
+.hire_reach_card{
+  background:#16315F;
+  padding:28px 20px;
+  border-radius:16px;
+}
+
+.hire_reach_icon{
+  width:42px;
+  height:42px;
+  background:#D4AF37;
+  color:#001E54;
+  font-weight:700;
+  border-radius:8px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:20px;
+}
+
+.hire_reach_card h3{
+  color:#fff;
+  font-size:16px;
+  margin-bottom:15px;
+}
+
+.hire_reach_card p{
+  color:rgba(255,255,255,.75);
+  font-size:14px;
+  line-height:1.8;
+}
+
+.hire_reach_note{
+  text-align:center;
+  color:rgba(255,255,255,.65);
+  max-width:900px;
+  margin:40px auto 0;
+  line-height:1.8;
+}
+
+/* Table */
+
+.hire_reach_table_title{
+  text-align:center;
+  color:#fff;
+  font-size:32px;
+  font-weight:600;
+  margin-top:70px;
+  margin-bottom:35px;
+}
+
+.hire_reach_table_wrapper{
+  overflow-x:auto;
+}
+
+.hire_reach_table{
+  width:100%;
+  border-collapse:collapse;
+  overflow:hidden;
+  border-radius:14px;
+}
+
+.hire_reach_table thead{
+  background:#16315F;
+}
+
+.hire_reach_table th{
+  padding:18px 16px;
+  text-align:left;
+  color:#D4AF37;
+  font-size:14px;
+}
+
+.hire_reach_table td{
+  padding:18px 16px;
+  color:#fff;
+  border-top:1px solid rgba(255,255,255,.08);
+  font-size:14px;
+}
+
+.hire_reach_table tbody tr:nth-child(even){
+  background:#08254D;
+}
+
+.hire_reach_table tbody tr:nth-child(odd){
+  background:#102C58;
+}
+
+/* Tablet */
+
+@media(max-width:991px){
+
+  .hire_reach_cards{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .hire_reach_title{
+    font-size:42px;
+  }
+
+  .hire_reach_table_title{
+    font-size:34px;
+  }
+}
+
+/* Mobile */
+
+@media(max-width:767px){
+
+  .hire_reach_cards{
+    grid-template-columns:1fr;
+  }
+
+  .hire_reach_title{
+    font-size:32px;
+  }
+
+  .hire_reach_desc{
+    font-size:16px;
+  }
+
+  .hire_reach_table_title{
+    font-size:28px;
+  }
+}
+
+/* ==========================================
+   HIRE PROCESS
+========================================== */
+
+.hire_process_section{
+  background:#fff;
+}
+
+.hire_process_label{
+  color:#D4AF37;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.hire_process_title{
+  max-width:900px;
+  margin:20px auto 0;
+  color:#033887;
+  font-size:48px;
+  font-weight:700;
+  line-height:1.2;
+}
+
+.hire_process_wrapper{
+  margin-top:70px;
+}
+
+.hire_process_card{
+  display:flex;
+  gap:20px;
+  align-items:flex-start;
+  background:#ffffff;
+  border-radius:20px;
+  padding:30px;
+  margin-bottom:24px;
+}
+
+.hire_process_number{
+  width:40px;
+  height:40px;
+  min-width:40px;
+  border-radius:50%;
+  background:#033887;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:700;
+  font-size:16px;
+}
+
+.hire_process_content{
+  width:100%;
+}
+
+.hire_process_header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+.hire_process_header h3{
+  color:#033887;
+  font-size:32px;
+  font-weight:700;
+  margin:0;
+}
+
+.hire_process_header span{
+  background:#E8F0FF;
+  color:#033887;
+  padding:8px 14px;
+  border-radius:999px;
+  font-size:13px;
+  font-weight:600;
+  white-space:nowrap;
+}
+
+.hire_process_content p{
+  margin-top:14px;
+  color:rgba(30,30,30,.70);
+  line-height:1.8;
+  font-size:16px;
+}
+
+.hire_process_notice{
+  margin-top:40px;
+  background:#001E54;
+  color:#fff;
+  padding:28px 35px;
+  border-radius:18px;
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.hire_process_notice_icon{
+  font-size:26px;
+}
+
+.hire_process_notice p{
+  margin:0;
+  line-height:1.8;
+}
+
+/* Tablet */
+
+@media(max-width:991px){
+
+  .hire_process_title{
+    font-size:42px;
+  }
+
+  .hire_process_header h3{
+    font-size:24px;
+  }
+}
+
+/* Mobile */
+
+@media(max-width:767px){
+
+  .hire_process_title{
+    font-size:32px;
+  }
+
+  .hire_process_card{
+    flex-direction:column;
+    padding:20px;
+  }
+
+  .hire_process_header{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .hire_process_header h3{
+    font-size:22px;
+  }
+
+  .hire_process_notice{
+    flex-direction:column;
+    text-align:center;
+  }
+}
+
+/* ======================================
+   QUALITY SECTION
+====================================== */
+
+.hire_quality_section {
+  background: #f8f9fc;
+}
+
+.hire_quality_label {
+  color: #D4AF37;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hire_quality_title {
+  color: #033887;
+  font-size: 40px;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.hire_quality_desc {
+  max-width: 760px;
+  margin: 30px auto 0;
+  color: rgba(30, 30, 30, 0.65);
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* TOP CARDS */
+
+.hire_quality_cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 60px;
+}
+
+.hire_quality_card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 32px;
+}
+
+.hire_quality_card h3 {
+  color: #033887;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.hire_quality_card ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.hire_quality_card li {
+  position: relative;
+  padding-left: 14px;
+  margin-bottom: 18px;
+  color: rgba(30, 30, 30, 0.75);
+  line-height: 1.8;
+}
+
+.hire_quality_card li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+}
+
+/* CERTIFICATES */
+
+.hire_certificate_title {
+  text-align: center;
+  color: #033887;
+  font-size: 36px;
+  font-weight: 700;
+  margin-top: 80px;
+}
+
+.hire_certificate_cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.hire_certificate_card {
+  background: #061B3A;
+  border-radius: 18px;
+  padding: 35px;
+  text-align: center;
+}
+
+.hire_certificate_card.active {
+  background: #033887;
+}
+
+.hire_certificate_card span {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 12px;
+}
+
+.hire_certificate_card h3 {
+  color: #D4AF37;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 16px 0;
+}
+
+.hire_certificate_card p {
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+
+  .hire_quality_cards,
+  .hire_certificate_cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hire_quality_title {
+    font-size: 42px;
+  }
+
+  .hire_certificate_title {
+    font-size: 38px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .hire_quality_cards,
+  .hire_certificate_cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hire_quality_title {
+    font-size: 32px;
+  }
+
+  .hire_certificate_title {
+    font-size: 28px;
+    line-height: 1.4;
+  }
+
+  .hire_quality_card,
+  .hire_certificate_card {
+    padding: 24px;
+  }
+}
+
+/* ==========================================
+   SUPPORT SECTION
+========================================== */
+
+.hire_support_section{
+  background:#061B3A;
+}
+
+.hire_support_label{
+  color:#D4AF37;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.hire_support_title{
+  max-width:1050px;
+  margin:24px auto 0;
+  color:#ffffff;
+  font-size:40px;
+  font-weight:700;
+  line-height:1.2;
+}
+
+.hire_support_desc{
+  max-width:850px;
+  margin:35px auto 0;
+  color:rgba(255,255,255,.75);
+  font-size:18px;
+  line-height:1.8;
+}
+
+.hire_support_grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+  margin-top:70px;
+}
+
+.hire_support_card{
+  background:rgba(255, 255, 255, 0.06);
+  border-radius:16px;
+  padding:32px;
+}
+
+.hire_support_phase{
+  color:#D4AF37;
+  font-size:16px;
+  font-weight:700;
+}
+
+.hire_support_card h3{
+  color:#fff;
+  font-size:20px;
+  font-weight:700;
+  margin-top:14px;
+}
+
+.hire_support_weeks{
+  color:rgba(255,255,255,.6);
+  margin-top:10px;
+  margin-bottom:20px;
+  font-size:13px;
+}
+
+.hire_support_card ul{
+  padding-left:18px;
+  margin:0;
+}
+
+.hire_support_card li{
+  color:rgba(255,255,255,.85);
+  line-height:2;
+  margin-bottom:8px;
+  font-size:14px;
+  list-style: disc;
+}
+
+.hire_support_benefit{
+  background:rgba(255, 255, 255, 0.08);
+  border-radius:16px;
+  padding:45px;
+  text-align:center;
+  margin-top:40px;
+}
+
+.hire_support_benefit h3{
+  color:#D4AF37;
+  font-size:32px;
+  font-weight:700;
+  margin-bottom:20px;
+}
+
+.hire_support_benefit p{
+  max-width:900px;
+  margin:0 auto;
+  color:rgba(255,255,255,.85);
+  font-size:16px;
+  line-height:1.9;
+}
+
+/* Tablet */
+
+@media(max-width:991px){
+
+  .hire_support_grid{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .hire_support_title{
+    font-size:42px;
+  }
+
+  .hire_support_desc{
+    font-size:18px;
+  }
+
+  .hire_support_benefit h3{
+    font-size:38px;
+  }
+}
+
+/* Mobile */
+
+@media(max-width:767px){
+
+  .hire_support_section{
+    padding:70px 0;
+  }
+
+  .hire_support_grid{
+    grid-template-columns:1fr;
+  }
+
+  .hire_support_title{
+    font-size:32px;
+    line-height:1.3;
+  }
+
+  .hire_support_desc{
+    font-size:16px;
+  }
+
+  .hire_support_card{
+    padding:24px;
+  }
+
+  .hire_support_card h3{
+    font-size:24px;
+  }
+
+  .hire_support_benefit{
+    padding:30px 20px;
+  }
+
+  .hire_support_benefit h3{
+    font-size:28px;
+  }
+
+  .hire_support_benefit p{
+    font-size:15px;
+  }
+}
+
+
+/* ==========================================
+   COMMERCIAL MODEL
+========================================== */
+
+.hire_commercial_section{
+  background:#fff;
+}
+
+.hire_commercial_label{
+  color:#D4AF37;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.hire_commercial_title{
+  color:#033887;
+  font-size:40px;
+  font-weight:700;
+  margin-top:20px;
+}
+
+.hire_commercial_desc{
+  max-width:700px;
+  margin:30px auto 0;
+  color:rgba(30, 30, 30, 0.65);;
+  font-size:18px;
+  line-height:1.8;
+}
+
+/* TABLE */
+
+.hire_commercial_table_wrapper{
+  margin-top:60px;
+  overflow-x:auto;
+}
+
+.hire_commercial_table{
+  width:100%;
+  border-collapse:collapse;
+  overflow:hidden;
+  border-radius:18px;
+}
+
+.hire_commercial_table thead{
+  background:#033887;
+}
+
+.hire_commercial_table th{
+  padding:18px;
+  text-align:left;
+  color:#fff;
+  font-size:13px;
+  font-weight:600;
+}
+
+.hire_commercial_table td{
+  padding:22px 18px;
+  vertical-align:top;
+  font-size:14px;
+  line-height:1.8;
+}
+
+.hire_commercial_table td:first-child{
+  width:32%;
+  font-weight:700;
+  color:#033887;
+}
+
+.hire_commercial_table td:last-child{
+  color:rgba(30,30,30,.70);
+}
+
+.hire_commercial_table tbody tr:nth-child(odd){
+  background:#F8F9FC;
+}
+
+.hire_commercial_table tbody tr:nth-child(even){
+  background:#FFFFFF;
+}
+
+/* NOTICE */
+
+.hire_commercial_notice{
+  margin-top:45px;
+  background:rgba(3, 56, 135, 0.06);
+  border-radius:18px;
+  padding:30px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:20px;
+}
+
+.hire_commercial_icon{
+  color:#033887;
+  font-size:34px;
+  font-weight:700;
+}
+
+.hire_commercial_notice p{
+  color:#033887;
+  font-size:18px;
+  font-weight:700;
+  max-width:900px;
+  margin:0;
+  line-height:1.5;
+}
+
+/* Tablet */
+
+@media(max-width:991px){
+
+  .hire_commercial_title{
+    font-size:42px;
+  }
+
+  .hire_commercial_desc{
+    font-size:18px;
+  }
+
+  .hire_commercial_notice p{
+    font-size:20px;
+  }
+}
+
+/* Mobile */
+
+@media(max-width:767px){
+
+  .hire_commercial_section{
+    padding:70px 0;
+  }
+
+  .hire_commercial_title{
+    font-size:32px;
+    line-height:1.3;
+  }
+
+  .hire_commercial_desc{
+    font-size:16px;
+  }
+
+  .hire_commercial_notice{
+    flex-direction:column;
+    text-align:center;
+    padding:24px;
+  }
+
+  .hire_commercial_notice p{
+    font-size:16px;
+  }
+
+  .hire_commercial_table th,
+  .hire_commercial_table td{
+    font-size:14px;
+    padding:14px;
+  }
+}
+
+/* =====================================
+   COMPLIANCE SECTION
+===================================== */
+
+.hire_compliance_section{
+  background:#F8F9FC;
+}
+
+.hire_compliance_label{
+  text-align:center;
+  color:#F0C519;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.hire_compliance_title{
+  max-width:1200px;
+  margin:20px auto 0;
+  color:#033887;
+  font-size:40px;
+  font-weight:700;
+  line-height:1.2;
+  text-align:center;
+}
+
+.hire_compliance_desc{
+  max-width:760px;
+  margin:30px auto 0;
+  text-align:center;
+  color:rgba(30,30,30,.65);
+  font-size:18px;
+  line-height:1.8;
+}
+
+.hire_compliance_grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:32px;
+  margin-top:70px;
+}
+
+.hire_compliance_card{
+  background:#FFFFFF;
+  border-radius:20px;
+  padding:40px;
+}
+
+.hire_compliance_card h3{
+  color:#033887;
+  font-size:14px;
+  font-weight:700;
+  margin-bottom:28px;
+}
+
+.hire_compliance_card ul{
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+
+.hire_compliance_card li{
+  color:rgba(30,30,30,.75);
+  font-size:14px;
+  line-height:1.9;
+  margin-bottom:18px;
+}
+.hire_compliance_list{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+
+.hire_compliance_list li{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  margin-bottom:18px;
+  color:rgba(30,30,30,.75);
+  line-height:1.8;
+  font-size:14px;
+}
+
+.hire_compliance_list li svg{
+  color:#6B7280;
+  min-width:16px;
+  margin-top:6px;
+  flex-shrink:0;
+}
+
+.hire_compliance_list li span{
+  flex:1;
+}
+/* Tablet */
+
+@media(max-width:991px){
+
+  .hire_compliance_title{
+    font-size:42px;
+  }
+
+  .hire_compliance_desc{
+    font-size:18px;
+  }
+
+  .hire_compliance_grid{
+    gap:24px;
+  }
+
+  .hire_compliance_card{
+    padding:30px;
+  }
+
+  .hire_compliance_card h3{
+    font-size:24px;
+  }
+}
+
+/* Mobile */
+
+@media(max-width:767px){
+
+  .hire_compliance_section{
+    padding:70px 0;
+  }
+
+  .hire_compliance_title{
+    font-size:32px;
+  }
+
+  .hire_compliance_desc{
+    font-size:16px;
+  }
+
+  .hire_compliance_grid{
+    grid-template-columns:1fr;
+    margin-top:40px;
+  }
+
+  .hire_compliance_card{
+    padding:24px;
+  }
+
+  .hire_compliance_card h3{
+    font-size:22px;
+  }
+
+  .hire_compliance_card li{
+    font-size:14px;
+    line-height:1.8;
+  }
+}
+
+/* ===================================
+   FAQ SECTION
+=================================== */
+
+.hire_faq_section{
+  background:#fff;
+}
+
+.hire_faq_label{
+  color:#F0C519;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.hire_faq_title{
+  color:#0F3D8C;
+  font-size:40px;
+  font-weight:700;
+  margin-top:20px;
+  line-height:1.2;
+}
+
+.hire_faq_wrapper{
+  margin-top:60px;
+} 
+.hire_faq_card{
+  background:#F4F6FB;
+  border-radius:18px;
+  margin-bottom:20px;
+  overflow:hidden;
+}
+
+.hire_faq_button{
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:24px 28px;
+  background:none;
+  border:none;
+  cursor:pointer;
+  text-align:left;
+}
+
+.hire_faq_button h3{
+  color:#0F3D8C;
+  font-size:20px;
+  font-weight:700;
+  margin:0;
+}
+
+.hire_faq_icon{
+  color:#0F3D8C;
+  transition:all .3s ease;
+  flex-shrink:0;
+}
+
+.hire_faq_content{
+  padding:0 28px 24px;
+}
+
+.hire_faq_content p{
+  color:rgba(30,30,30,.65);
+  line-height:1.8;
+  margin:0;
+}
+
+/* ======================================
+   CONTACT FORM SECTION
+====================================== */
+
+.hire_contact_section{
+  background:#F8F9FC;
+}
+
+.hire_contact_label{
+  color:#F0C519;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.hire_contact_wrapper{
+  background:#FFFFFF;
+  border-radius:24px;
+  overflow:hidden;
+}
+
+.hire_contact_header{
+  background:#001E54;
+  padding:55px 40px;
+  text-align:center;
+}
+
+.hire_contact_header h2{
+  color:#F0C519;
+  font-size:40px;
+  font-weight:700;
+  line-height:1.2;
+  margin-bottom:20px;
+}
+
+.hire_contact_header p{
+  color:rgba(255,255,255,.75);
+  max-width:700px;
+  margin:0 auto;
+  font-size:18px;
+  line-height:1.8;
+}
+
+.hire_contact_body{
+  padding:50px 60px;
+}
+
+.hire_contact_grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:24px;
+}
+
+.hire_contact_field{
+  display:flex;
+  flex-direction:column;
+}
+
+.hire_contact_field label{
+  color:#1E1E1E;
+  font-size:14px;
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+.hire_contact_field input,
+.hire_contact_field textarea{
+  width:100%;
+  border:1px solid #D9E0EB;
+  background:#F8F9FC;
+  border-radius:12px;
+  padding:14px 16px;
+  font-size:15px;
+  outline:none;
+}
+
+.hire_contact_field input::placeholder,
+.hire_contact_field textarea::placeholder{
+  color:#A0A8B5;
+}
+
+.hire_contact_field textarea{
+  resize:none;
+  min-height:140px;
+}
+
+.hire_contact_btn_wrapper{
+  display:flex;
+  justify-content:flex-end;
+  margin-top:30px;
+}
+
+.hire_contact_btn{
+  background:#F0C519;
+  color:#001E54;
+  border:none;
+  padding:18px 40px;
+  border-radius:999px;
+  font-weight:700;
+  font-size:16px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.hire_contact_btn:hover{
+  transform:translateY(-2px);
+}
+
+/* Tablet */
+
+@media(max-width:991px){
+
+  .hire_contact_header h2{
+    font-size:42px;
+  }
+
+  .hire_contact_body{
+    padding:40px;
+  }
+
+  .hire_contact_grid{
+    gap:20px;
+  }
+}
+
+/* Mobile */
+
+@media(max-width:767px){
+
+  .hire_contact_section{
+    padding:70px 0;
+  }
+
+  .hire_contact_header{
+    padding:40px 24px;
+  }
+
+  .hire_contact_header h2{
+    font-size:30px;
+  }
+
+  .hire_contact_header p{
+    font-size:15px;
+  }
+
+  .hire_contact_body{
+    padding:24px;
+  }
+
+  .hire_contact_grid{
+    grid-template-columns:1fr;
+  }
+
+  .hire_contact_btn_wrapper{
+    justify-content:center;
+  }
+
+  .hire_contact_btn{
+    width:100%;
+  }
+}
+
+/* ======================================
+   FINAL CTA
+====================================== */
+
+.hire_final_cta_section{
+  background:#001E54;
+}
+
+.hire_final_cta_title{
+  color:#FFFFFF;
+  font-size:40px;
+  font-weight:700;
+  line-height:1.2;
+  max-width:900px;
+  margin:0 auto;
+}
+
+.hire_final_cta_desc{
+  max-width:720px;
+  margin:32px auto 0;
+  color:rgba(255,255,255,.75);
+  font-size:18px;
+  line-height:1.8;
+}
+
+.hire_final_cta_btn{
+  margin-top:40px;
+  background:#F0C519;
+  color:#001E54;
+  border:none;
+  border-radius:999px;
+  padding:18px 42px;
+  font-size:16px;
+  font-weight:700;
+  cursor:pointer;
+  transition:all .3s ease;
+}
+
+.hire_final_cta_btn:hover{
+  transform:translateY(-2px);
+}
+
+.hire_final_cta_email{
+  margin-top:36px;
+  color:rgba(255,255,255,.45);
+  font-size:16px;
+}
+
+.hire_final_cta_email a{
+  color:rgba(255,255,255,.45);
+  text-decoration:none;
+  margin-left:5px;
+}
+
+.hire_final_cta_email a:hover{
+  color:#FFFFFF;
+}
+
+/* Tablet */
+
+@media(max-width:991px){
+
+  .hire_final_cta_title{
+    font-size:48px;
+  }
+
+  .hire_final_cta_desc{
+    font-size:18px;
+  }
+}
+
+/* Mobile */
+
+@media(max-width:767px){
+
+  .hire_final_cta_section{
+    padding:80px 0;
+  }
+
+  .hire_final_cta_title{
+    font-size:32px;
+    line-height:1.3;
+  }
+
+  .hire_final_cta_desc{
+    font-size:16px;
+    margin-top:20px;
+  }
+
+  .hire_final_cta_btn{
+    width:100%;
+    margin-top:30px;
+  }
+
+  .hire_final_cta_email{
+    font-size:14px;
+    line-height:1.6;
+  }
+}
+
+/* beow old code css */

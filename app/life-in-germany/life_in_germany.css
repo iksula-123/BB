@@ -1,0 +1,960 @@
+/* =====================================
+   LIFE IN GERMANY HERO
+===================================== */
+
+.life_germany_hero{
+  position:relative;
+  /* min-height:720px; */
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  /* display:flex; */
+  /* align-items:center; */
+}
+
+.life_germany_overlay{
+  position:absolute;
+  inset:0;
+
+  background:linear-gradient(
+    90deg,
+    rgba(0, 30, 84, 0.95) 0%,
+    rgba(0, 30, 84, 0.88) 35%,
+    rgba(0, 30, 84, 0.55) 65%,
+    rgba(0, 30, 84, 0.20) 100%
+  );
+}
+
+.life_germany_content{
+  /* max-width:720px;
+  padding:100px 0; */
+}
+
+.life_germany_label{
+  color:#F0C519;
+  font-size:14px;
+  font-weight:600;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+
+.life_germany_title{
+  color:#FFFFFF;
+  font-size:48px;
+  font-weight:700;
+  line-height:1.1;
+  margin-top:20px;
+}
+
+.life_germany_title span{
+  color:#F0C519;
+}
+
+.life_germany_desc{
+  color:#FFFFFF;
+  font-size:20px;
+  line-height:1.6;
+  margin-top:30px;
+  max-width:650px;
+}
+
+.life_germany_primary_btn{
+  background:#F0C519;
+  color:#001E54;
+  border:none;
+  border-radius:999px;
+  padding:18px 34px;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.life_germany_secondary_btn{
+  background:transparent;
+  color:#FFFFFF;
+  border:2px solid #FFFFFF;
+  border-radius:999px;
+  padding:18px 34px;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.life_germany_note{
+  margin-top:24px;
+  color:rgba(255,255,255,.75);
+  font-size:16px;
+}
+
+/* Tablet */
+
+@media (max-width:991px){
+
+  .life_germany_hero{
+    min-height:620px;
+  }
+
+  .life_germany_title{
+    font-size:54px;
+  }
+
+  .life_germany_desc{
+    font-size:18px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width:767px){
+
+  .life_germany_hero{
+    min-height:auto;
+  }
+
+  .life_germany_content{
+    padding:16px 0;
+  }
+
+  .life_germany_title{
+    font-size:38px;
+    line-height:1.2;
+  }
+
+  .life_germany_desc{
+    font-size:16px;
+  }
+
+  .life_germany_primary_btn,
+  .life_germany_secondary_btn{
+    width:100%;
+    font-size:16px;
+  }
+
+  .life_germany_note{
+    font-size:14px;
+  }
+}
+
+/* ===================================
+   WHY GERMANY
+=================================== */
+
+.why_germany_section {
+  background: #f8f9fc;
+}
+
+.why_germany_label {
+  color: #c89c00;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.why_germany_title {
+  color: #033887;
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-top: 24px;
+}
+
+.why_germany_desc {
+  max-width: 760px;
+  margin: 32px auto 0;
+  color: #6d6d6d;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.why_germany_card {
+  background: #FEFBF0;
+  border-radius: 20px;
+  padding: 40px 30px;
+  text-align: center;
+  min-height: 250px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.why_germany_card h3 {
+  color: #033887;
+  font-size: 36px;
+  font-weight: 700;
+  margin-top: 24px;
+}
+
+.why_germany_card p {
+  margin-top: 16px;
+  color: #6d6d6d;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ======================
+   TABLET
+====================== */
+
+@media (max-width: 1024px) {
+  .why_germany_title {
+    font-size: 44px;
+  }
+
+  .why_germany_desc {
+    font-size: 18px;
+  }
+
+  .why_germany_card {
+    min-height: 230px;
+  }
+
+  .why_germany_card h3 {
+    font-size: 28px;
+  }
+}
+
+/* ======================
+   MOBILE
+====================== */
+
+@media (max-width: 767px) {
+  .why_germany_title {
+    font-size: 32px;
+    line-height: 1.25;
+  }
+
+  .why_germany_desc {
+    font-size: 16px;
+    margin-top: 20px;
+  }
+
+  .why_germany_card {
+    min-height: auto;
+    padding: 30px 24px;
+  }
+
+  .why_germany_card h3 {
+    font-size: 26px;
+  }
+
+  .why_germany_card p {
+    font-size: 15px;
+  }
+}
+
+/* ==========================
+   EARNINGS SECTION
+========================== */
+
+.earnings_section{
+  background:#001E54;
+}
+
+.earnings_label{
+  color:#F0C519;
+  font-size:12px;
+  font-weight:600;
+  text-transform:uppercase;
+  letter-spacing:1.5px;
+}
+
+.earnings_title{
+  color:#ffffff;
+  font-size:40px;
+  font-weight:700;
+  line-height:1.2;
+  margin-top:24px;
+}
+
+.earnings_desc{
+  max-width:760px;
+  margin:24px auto 0;
+  color:rgba(255,255,255,.75);
+  font-size:20px;
+  line-height:1.6;
+}
+
+.earnings_table_wrapper{
+  margin-top:60px;
+  overflow-x:auto;
+  border-radius:18px;
+}
+
+.earnings_table{
+  width:100%;
+  min-width:900px;
+  border-collapse:collapse;
+  background:#142F5A;
+  border-radius:18px;
+  overflow:hidden;
+}
+
+.earnings_table thead{
+  background:#203A63
+}
+
+.earnings_table th{
+  color:rgba(255,255,255,.65);
+  font-size:13px;
+  font-weight:600;
+  text-align:left;
+  padding:18px;
+}
+
+.earnings_table td{
+  color:#ffffff;
+  padding:22px 18px;
+  font-size:15px;
+  border-top:1px solid rgba(255,255,255,.06);
+}
+
+.earnings_table tbody tr:hover{
+  background:rgba(255,255,255,.03);
+}
+
+.earnings_note{
+  text-align:center;
+  color:rgba(255,255,255,.45);
+  font-size:13px;
+  margin-top:28px;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media(max-width:991px){
+
+  .earnings_title{
+    font-size:42px;
+  }
+
+  .earnings_desc{
+    font-size:18px;
+  }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:767px){
+
+  .earnings_title{
+    font-size:32px;
+    line-height:1.3;
+  }
+
+  .earnings_desc{
+    font-size:16px;
+    margin-top:18px;
+  }
+
+  .earnings_table{
+    min-width:850px;
+  }
+
+  .earnings_table th,
+  .earnings_table td{
+    padding:14px;
+    font-size:13px;
+  }
+
+  .earnings_note{
+    font-size:12px;
+    margin-top:20px;
+  }
+}
+
+/* ==================================
+   COST OF LIVING
+================================== */
+
+.cost_section{
+  background:#F8F9FC;
+}
+
+.cost_label{
+  color:#C89C00;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+
+.cost_title{
+  color:#033887;
+  font-size:40px;
+  font-weight:700;
+  line-height:1.15;
+  margin-top:24px;
+}
+
+.cost_desc{
+  max-width:720px;
+  margin:24px auto 0;
+  color:#6D6D6D;
+  font-size:18px;
+  line-height:1.6;
+}
+
+.cost_grid{
+  display:grid;
+  grid-template-columns:1.5fr 0.9fr;
+  gap:42px;
+  align-items:start;
+  margin-top:60px;
+}
+
+.cost_card{
+  background:#EEF2F8;
+  border-radius:14px;
+  padding:18px;
+  display:flex;
+  gap:16px;
+  margin-bottom:12px;
+}
+
+.cost_icon{
+  width:44px;
+  height:44px;
+  border-radius:999px;
+  background:#E2E8F0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#033887;
+  flex-shrink:0;
+}
+
+.cost_small_title{
+  color:#6D6D6D;
+  font-size:13px;
+  margin-bottom:2px;
+}
+
+.cost_card h4{
+  color:#033887;
+  font-size:16px;
+  font-weight:700;
+  margin-bottom:4px;
+}
+
+.cost_card span{
+  color:#7A7A7A;
+  font-size:13px;
+  line-height:1.5;
+  display:block;
+}
+
+.cost_total_card{
+  background:#033887;
+  border-radius:14px;
+  padding:18px 22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:10px;
+}
+
+.cost_total_card span{
+  color:#ffffff;
+  font-size:14px;
+  font-weight:600;
+}
+
+.cost_total_card strong{
+  color:#F0C519;
+  font-size:18px;
+  font-weight:700;
+}
+
+.cost_image_wrapper{
+  height:100%;
+}
+
+.cost_image{
+  width:100%;
+  height:100%;
+  min-height:620px;
+  object-fit:cover;
+  border-radius:20px;
+  display:block;
+}
+
+/* Tablet */
+
+@media(max-width:1024px){
+
+  .cost_grid{
+    grid-template-columns:1fr;
+  }
+
+  .cost_image{
+    min-height:500px;
+  }
+
+  .cost_title{
+    font-size:42px;
+  }
+}
+
+/* Mobile */
+
+@media(max-width:767px){
+
+  .cost_title{
+    font-size:32px;
+    line-height:1.25;
+  }
+
+  .cost_desc{
+    font-size:16px;
+  }
+
+  .cost_card{
+    padding:16px;
+  }
+
+  .cost_card h4{
+    font-size:20px;
+  }
+
+  .cost_total_card{
+    flex-direction:column;
+    gap:10px;
+    text-align:center;
+  }
+
+  .cost_total_card strong{
+    font-size:22px;
+  }
+
+  .cost_image{
+    min-height:350px;
+  }
+}
+
+/* ====================================
+   WORK LIFE COMPARISON
+==================================== */
+
+.work_life_section{
+  background:#001E54;
+}
+
+.work_life_label{
+  color:#F0C519;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+
+.work_life_title{
+  color:#ffffff;
+  font-size:40px;
+  font-weight:700;
+  line-height:1.15;
+  margin-top:24px;
+}
+
+.work_life_desc{
+  max-width:760px;
+  margin:28px auto 0;
+  color:rgba(255,255,255,.75);
+  font-size:18px;
+  line-height:1.6;
+}
+
+.work_life_table_wrapper{
+  margin-top:60px;
+  overflow-x:auto;
+  border-radius:20px;
+}
+
+.work_life_table{
+  width:100%;
+  min-width:900px;
+  border-collapse:collapse;
+  background:#102B57;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.work_life_table thead{
+  background:#183665;
+}
+
+.work_life_table th{
+  padding:18px 22px;
+  text-align:left;
+  color:rgba(255,255,255,.7);
+  font-size:14px;
+  font-weight:600;
+}
+
+.work_life_table td{
+  padding:20px 22px;
+  color:#ffffff;
+  font-size:15px;
+  border-top:1px solid rgba(255,255,255,.04);
+}
+
+.work_life_table tbody tr:nth-child(odd){
+  background:#122F5D;
+}
+
+.work_life_table tbody tr:nth-child(even){
+  background:#0F2A55;
+}
+
+.work_life_table td:first-child{
+  color:#D9E4FF;
+  font-weight:600;
+}
+
+.country_heading{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.comparison_cell{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.negative{
+  color:#FF8080 !important;
+}
+
+.positive{
+  color:#66E599 !important;
+}
+
+.negative svg{
+  color:#FF8080;
+  flex-shrink:0;
+}
+
+.positive svg{
+  color:#66E599;
+  flex-shrink:0;
+}
+
+/* ====================
+   TABLET
+==================== */
+
+@media (max-width:1024px){
+
+  .work_life_title{
+    font-size:44px;
+  }
+
+  .work_life_desc{
+    font-size:18px;
+  }
+}
+
+/* ====================
+   MOBILE
+==================== */
+
+@media (max-width:767px){
+
+  .work_life_title{
+    font-size:32px;
+    line-height:1.25;
+  }
+
+  .work_life_desc{
+    font-size:16px;
+    margin-top:20px;
+  }
+
+  .work_life_table{
+    min-width:800px;
+  }
+
+  .work_life_table th,
+  .work_life_table td{
+    padding:14px;
+    font-size:13px;
+  }
+
+  .comparison_cell{
+    gap:6px;
+  }
+
+  .comparison_cell svg{
+    width:14px;
+    height:14px;
+  }
+}
+/* =====================================
+   LIFE BEYOND WORK
+===================================== */
+
+.life_beyond_section{
+  background:#F8F9FC;
+}
+
+.life_beyond_label{
+  color:#C89C00;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+
+.life_beyond_title{
+  color:#033887;
+  font-size:40px;
+  font-weight:700;
+  line-height:1.2;
+  margin-top:24px;
+}
+
+.life_beyond_desc{
+  max-width:760px;
+  margin:24px auto 0;
+  color:#6D6D6D;
+  font-size:18px;
+  line-height:1.7;
+}
+
+.life_beyond_grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:28px;
+  margin-top:60px;
+}
+
+.life_beyond_card{
+  background:#EEF2F8;
+  border-radius:18px;
+  padding:32px;
+  transition:all .3s ease;
+}
+
+.life_beyond_card:hover{
+  transform:translateY(-4px);
+}
+
+.life_beyond_icon{
+  width:52px;
+  height:52px;
+  border-radius:999px;
+  background:#E1E8F3;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#033887;
+  margin-bottom:24px;
+}
+
+.life_beyond_card h3{
+  color:#033887;
+  font-size:18px;
+  font-weight:700;
+  margin-bottom:16px;
+}
+
+.life_beyond_card p{
+  color:#6D6D6D;
+  font-size:15px;
+  line-height:1.7;
+}
+
+/* Tablet */
+
+@media (max-width:1024px){
+
+  .life_beyond_grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .life_beyond_title{
+    font-size:42px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width:767px){
+
+  .life_beyond_grid{
+    grid-template-columns:1fr;
+    gap:20px;
+  }
+
+  .life_beyond_title{
+    font-size:32px;
+    line-height:1.3;
+  }
+
+  .life_beyond_desc{
+    font-size:16px;
+  }
+
+  .life_beyond_card{
+    padding:24px;
+  }
+
+  .life_beyond_card h3{
+    font-size:20px;
+  }
+}
+
+/* ====================================
+   GERMANY CTA
+==================================== */
+
+.germany_cta_section{
+  background:#061B3A;
+}
+
+.germany_cta_flag{
+  width:108px;
+  height:108px;
+  margin:0 auto;
+  border-radius:999px;
+  background:rgba(255,255,255,.08);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:48px;
+}
+
+.germany_cta_title{
+  color:#ffffff;
+  font-size:40px;
+  font-weight:700;
+  line-height:1.15;
+  margin-top:40px;
+}
+
+.germany_cta_desc{
+  max-width:760px;
+  margin:28px auto 0;
+  color:rgba(255,255,255,.72);
+  font-size:18px;
+  line-height:1.7;
+}
+
+.germany_cta_btns{
+  display:flex;
+  justify-content:center;
+  gap:18px;
+  margin-top:48px;
+  flex-wrap:wrap;
+}
+
+.germany_cta_primary{
+  min-width:260px;
+  height:60px;
+  border:none;
+  border-radius:999px;
+  background:#F0C519;
+  color:#001E54;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.germany_cta_primary:hover{
+  transform:translateY(-2px);
+}
+
+.germany_cta_secondary{
+  min-width:260px;
+  height:60px;
+  border-radius:999px;
+  border:2px solid #ffffff;
+  background:transparent;
+  color:#ffffff;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.germany_cta_secondary:hover{
+  background:#ffffff;
+  color:#001E54;
+}
+
+.germany_cta_note{
+  margin-top:40px;
+  color:rgba(255,255,255,.35);
+  font-size:13px;
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width:1024px){
+
+  .germany_cta_title{
+    font-size:48px;
+  }
+
+  .germany_cta_desc{
+    font-size:20px;
+  }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width:767px){
+
+  .germany_cta_flag{
+    width:80px;
+    height:80px;
+    font-size:34px;
+  }
+
+  .germany_cta_title{
+    font-size:34px;
+    margin-top:24px;
+    line-height:1.25;
+  }
+
+  .germany_cta_desc{
+    font-size:16px;
+    line-height:1.7;
+    margin-top:18px;
+  }
+
+  .germany_cta_btns{
+    flex-direction:column;
+    align-items:center;
+    margin-top:32px;
+  }
+
+  .germany_cta_primary,
+  .germany_cta_secondary{
+    width:100%;
+    max-width:320px;
+    min-width:auto;
+    height:56px;
+    font-size:16px;
+  }
+
+  .germany_cta_note{
+    font-size:13px;
+    line-height:1.7;
+    margin-top:28px;
+  }
+}
