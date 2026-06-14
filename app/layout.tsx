@@ -5,7 +5,7 @@ import "./globals.css";
 import "./page.css";
 import "./life-in-germany/life_in_germany.css";
 import "./hire-from-us/hire_from_us.css";
-import "./programme/programme.css";
+// import "./programme/programme.css";
 import "./about-us/about_us.css";
 import AosProvider from "@/components/common/aos_provider";
 

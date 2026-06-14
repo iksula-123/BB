@@ -1,5 +1,5 @@
 "use client";
-
+import './programme.css';
 import {
   Clock3,
   BookOpen,

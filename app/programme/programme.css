@@ -20,7 +20,7 @@
 }
 
 .programme_section_desc {
-  color: #757575;
+  color: #1E1E1EA6;
   margin-top: 20px;
   font-size: 18px;
 }
@@ -256,7 +256,7 @@ border-radius: 16px;
 }
 .tyni_text{
 font-size: 12px;
-color:#757575;
+color:#1E1E1EA6;
 }
 .programme_phase_card{
   background:#fff;
@@ -283,11 +283,12 @@ color:#757575;
   color:#033887;
   margin-top:20px;
   font-size:30px;
+  font-weight: 700;
 }
 
 .programme_phase_card p{
   margin-top:12px;
-  color:#757575;
+  color:#1E1E1EA6;
   line-height:1.8;
   font-size: 16px;
 }
@@ -299,6 +300,7 @@ color:#757575;
 .programme_phase_highlight h3{
     color: #F0C519;
     font-size: 30px;
+    font-weight: 700;
 }
 .programme_phase_highlight p{
   color:white;
@@ -602,7 +604,7 @@ color:#757575;
 
 .programme_option_title_blue {
   color: #033887;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 600;
   margin-bottom: 16px;
 }
@@ -891,7 +893,7 @@ color:#757575;
   padding-left: 24px;
   margin-bottom: 14px;
   line-height: 1.7;
-  color: #757575;
+  color: #1E1E1EA6;
   font-size: 14px;
 }
 
