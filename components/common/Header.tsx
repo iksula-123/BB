@@ -24,10 +24,11 @@ export default function Header() {
 
           {/* Desktop Menu */}
           <nav className="hidden lg:flex items-center gap-12">
-            <Link href="/about-us" className="bb_nav_link">About Us</Link>
-            <Link href="/life-in-germany" className="bb_nav_link">Life in Germany</Link>
             <Link href="/programme" className="bb_nav_link">The Programme</Link>
+            <Link href="/life-in-germany" className="bb_nav_link">Life in Germany</Link>
             <Link href="/hire-from-us" className="bb_nav_link">Hire from Us</Link>
+            <Link href="/about-us" className="bb_nav_link">About Us</Link>      
+            
             
           </nav>
 
