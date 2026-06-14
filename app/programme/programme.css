@@ -356,6 +356,7 @@ color:#1E1E1EA6;
 .programme_journey_card h3{
   color:white;
   font-size:24px;
+  font-weight: 700;
 }
 
 .programme_journey_card p{
@@ -429,6 +430,7 @@ color:#1E1E1EA6;
   color:#033887;
   font-size:24px;
   margin-top:20px;
+  font-weight: 700;
 }
 
 .programme_support_card ul{
