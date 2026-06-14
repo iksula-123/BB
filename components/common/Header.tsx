@@ -10,7 +10,7 @@ export default function Header() {
 
   return (
     <header className="bb_header">
-      <div className="max-w-[1200px] mx-auto">
+      <div className="max-w-[1400px] mx-auto">
         <div className="flex items-center justify-between h-[72px]">
 
           {/* Logo */}
@@ -28,7 +28,7 @@ export default function Header() {
             <Link href="/life-in-germany" className="bb_nav_link">Life in Germany</Link>
             <Link href="/programme" className="bb_nav_link">The Programme</Link>
             <Link href="/hire-from-us" className="bb_nav_link">Hire from Us</Link>
-            <Link href="/faqs" className="bb_nav_link">FAQs</Link>
+            
           </nav>
 
           {/* Desktop Buttons */}
